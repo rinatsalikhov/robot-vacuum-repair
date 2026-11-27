@@ -54,7 +54,8 @@ analysis.
 
 ### 4. Print & install
 
-The finished gear, ready for installation:
+The finished gear, ready for installation — print artifacts trimmed before
+installing, as usual for FDM prints:
 
 ![The finished printed gear](img/result_real.jpg)
 
