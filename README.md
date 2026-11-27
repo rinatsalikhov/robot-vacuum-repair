@@ -18,9 +18,12 @@ with zero prior 3D/CAD experience.
 
 ### 1. Spec on paper
 
-Spec-driven development, old school: the spec was drawn on a sheet of graph
-paper — dimensions, fits, the mounting hole — and photographed together with
-the broken part.
+Spec-driven development, old school — but designed for AI from the start.
+Instead of a textual measurement list, the spec was deliberately created in
+a photo-based form: drawn on squared paper — dimensions, fits, the mounting
+hole — and photographed together with the broken part. The 5 mm grid pitch
+serves as a built-in scale reference, letting the AI derive and cross-check
+dimensions directly from the photo.
 
 ![Hand-drawn spec with the broken part](img/spec1.jpg)
 
