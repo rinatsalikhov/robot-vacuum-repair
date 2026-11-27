@@ -43,7 +43,11 @@ analysis.
 
 ### 4. Print & install
 
-![Printed part](img/spec2.jpg)
+![Freshly printed part](img/spec2.jpg)
+
+The finished gear, ready for installation:
+
+![The finished printed gear](img/result_real.jpg)
 
 The printed part fit on the first revision. The vacuum is back in service.
 
