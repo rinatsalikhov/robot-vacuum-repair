@@ -27,9 +27,12 @@ the broken part.
 ### 2. Studying the original
 
 Photos of the surviving neighboring part gave the mating geometry: flange
-shape, the square drive socket, wall thicknesses.
+shape, the square drive socket, wall thicknesses. A side view of the worn
+gear showed the tooth profile.
 
 ![Original part, top view](img/spec3_neighbour.jpg)
+
+![Worn gear, side view](img/spec2.jpg)
 
 ### 3. AI-assisted modeling
 
@@ -42,8 +45,6 @@ analysis.
 ![Render of the designed model](img/result_render.jpg)
 
 ### 4. Print & install
-
-![Freshly printed part](img/spec2.jpg)
 
 The finished gear, ready for installation:
 
