@@ -26,11 +26,16 @@ the broken part.
 
 ### 2. Studying the original
 
-Photos of the surviving neighboring part gave the mating geometry: flange
-shape, the square drive socket, wall thicknesses. A side view of the worn
-gear showed the tooth profile.
+The neighboring gear survived intact — its photo provided the mating
+geometry (flange shape, wall thicknesses) and the reference for the square
+drive socket. The AI used this photo to compute the tooth geometry of the
+worn section of the broken gear with standard gear formulas; I manually
+reviewed those formulas and the intermediate results — in the generated
+artifact files and text notes — before trusting the numbers.
 
-![Original part, top view](img/spec3_neighbour.jpg)
+![Neighboring gear with the square drive socket](img/spec3_neighbour.jpg)
+
+Side view of the broken gear — how far the teeth were worn away:
 
 ![Worn gear, side view](img/spec2.jpg)
 
